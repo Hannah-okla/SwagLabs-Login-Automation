@@ -1,6 +1,6 @@
 # Swag Labs Automated UI Testing (Java + Selenium)
 
-Initial project structure for Week 1.
+Initial project structure 
 
 ## Team Modules
 1. Login Module
